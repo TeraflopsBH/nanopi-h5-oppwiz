@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/nanopi-h5-oppwiz-logo.png" alt="qBitTorrent Updater" width="auto">
+  <img src="assets/nanopi-h5-oppwiz-logo.png" alt="NanoPi H5 OPP Wizard" width="auto">
 </p>
 <br>
 
