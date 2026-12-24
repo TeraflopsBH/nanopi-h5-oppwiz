@@ -65,6 +65,6 @@ When installing, the script resolves the source `.dts` in this order:
 
 ## Safety & Notes
 
-- Modifying OPPs and voltages can cause instability, throttling, or overheating—keep serial/recovery access and backups ready before rebooting.
+- Modifying OPPs and voltages can cause instability, throttling, or overheating - keep serial/recovery access and backups ready before rebooting.
 - `install` and `revert` exit with `10` when no action is needed (already applied or already stock, unless overridden).
 - Pass `--dts-file` (or preserve your working directory) when invoking via `sudo` if your `.dts` lives in your user home directory.
