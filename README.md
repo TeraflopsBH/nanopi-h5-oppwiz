@@ -12,6 +12,12 @@ Interactive TUI and CLI utility, mainly intended for DietPi, on the **NanoPi Neo
 
 Originally written for DietPi-based NanoPi Neo Plus2 boards, it may work on other Allwinner H5 NanoPi hardware, though it has not been tested on other boards.
 
+<br>
+<p align="center">
+  <img width="auto" alt="whiptail interactive menu" src="https://github.com/user-attachments/assets/0d4f35e4-95ad-46eb-8236-dbbf4804981d" />
+</p>
+<br>
+
 ## Features
 
 - Interactive TUI & CLI fallback: Adapts to terminal resizing (`40x12` minimum) and automatically falls back to numbered text prompts when no interactive terminal is available.
